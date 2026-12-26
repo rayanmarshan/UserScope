@@ -46,18 +46,12 @@
 ## التثبيت (Kali Linux)
 
 ```bash
-# تحديث الحزم والتأكد من وجود Python 3 و pip
-sudo apt update && sudo apt install -y python3 python3-pip python3-venv
-
-# الدخول إلى مجلد المشروع
+git clone https://github.com/rayanmarshan/UserScope.git
 cd UserScope
-
-# إنشاء وتفعيل بيئة افتراضية (موصى به)
-python3 -m venv venv
-source venv/bin/activate
-
-# تثبيت المكتبات المطلوبة
 pip install -r requirements.txt
+python3 userscope.py
+
+
 ```
 
 ---
