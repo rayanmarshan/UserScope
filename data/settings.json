@@ -1,0 +1,15 @@
+{
+    "max_concurrency": 15,
+    "timeout": 10.0,
+    "results_dir": "C:\\Users\\rayan\\.gemini\\antigravity\\scratch\\UserScope\\results",
+    "show_not_found": true,
+    "show_unknown": true,
+    "enabled_categories": [
+        "Social Media",
+        "Developer Platforms",
+        "Gaming Platforms",
+        "Content Platforms",
+        "Cybersecurity Platforms"
+    ],
+    "disabled_platforms": []
+}
